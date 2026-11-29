@@ -25,7 +25,7 @@ const TICKER_ITEMS = [
   "Мокко",
   "Дрип-кава",
   "Свіжа випічка",
-  "Обсмажка по середах",
+  "Обсмаження щосереди",
 ];
 
 export default function Hero() {
@@ -41,13 +41,13 @@ export default function Hero() {
             <span className={styles.line}>Кава, яка</span>
             <span className={styles.line}>знає вас</span>
             <span className={styles.line}>
-              <em className={styles.accentWord}>по імені</em>
+              <em className={styles.accentWord}>на ім'я</em>
             </span>
           </motion.h1>
 
           <motion.p className={styles.lead} variants={item}>
-            Невелика кав'ярня в двох кроках від вашого двору: спеціяльна
-            обсмажка, домашня випічка до семи й бариста, який пам'ятає ваше
+            Невелика кав'ярня за два кроки від вашого двору: спеціальне
+            обсмаження, домашня випічка до сьомої й бариста, який пам'ятає ваше
             замовлення ще до того, як ви сіли.
           </motion.p>
 
@@ -81,7 +81,7 @@ export default function Hero() {
           </motion.div>
 
           <span className={`${styles.chip} ${styles.chip1}`}>
-            обжарка в маленькій партії
+            обсмаження малими партіями
           </span>
           <span className={`${styles.chip} ${styles.chip2}`}>
             випічка до 7:00 🥐

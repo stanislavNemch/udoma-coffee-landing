@@ -119,7 +119,7 @@ export default function Contact() {
               ))}
             </div>
 
-            <p className={styles.handNote}>і так, кіт Барні не кусає →</p>
+            <p className={styles.handNote}>і так, кіт Барні не кусається →</p>
           </motion.div>
 
           <motion.div
@@ -157,7 +157,7 @@ export default function Contact() {
                     </svg>
                     <h3 className={styles.successTitle}>Заявка у нас!</h3>
                     <p className={styles.successText}>
-                      Перетелефонуємо протягом години і приберемо найкращий
+                      Перетелефонуємо протягом години і прибережемо найкращий
                       диван біля вікна. А поки — завітайте: вул. Садова, 12,
                       під'їзд 3.
                     </p>

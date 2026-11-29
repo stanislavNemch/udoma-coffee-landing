@@ -33,7 +33,7 @@ export const MENU: MenuGroup[] = [
         desc: "найулюбленіший напій у дворі",
         hit: true,
       },
-      { name: "Дрип-кава", price: "130 грн", desc: "допомагаємо безкоштовно" },
+      { name: "Дрип-кава", price: "130 грн", desc: "доливаємо безкоштовно" },
     ],
   },
   {
@@ -57,7 +57,7 @@ export const MENU: MenuGroup[] = [
     ],
   },
   {
-    title: "Випічка до семи ранку",
+    title: "Випічка до сьомої ранку",
     items: [
       {
         name: "Круасан вершковий",
@@ -94,8 +94,8 @@ export const CONTACT_ITEMS: ContactInfoItem[] = [
   },
   {
     label: "Пошта",
-    value: "privet@udoma.coffee",
-    href: "mailto:privet@udoma.coffee",
+    value: "pryvit@udoma.coffee",
+    href: "mailto:pryvit@udoma.coffee",
     icon: "mail",
   },
 ];

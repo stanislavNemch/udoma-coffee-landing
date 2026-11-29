@@ -18,7 +18,7 @@ export default function Footer() {
           <a
             href="#top"
             className={styles.brandLogo}
-            aria-label="Кав'ярня «У дома» — наверх"
+            aria-label="Кав'ярня «У дома» — нагору"
           >
             <CupLogo />
             <span className={styles.brandName}>
@@ -26,14 +26,14 @@ export default function Footer() {
             </span>
           </a>
           <p className={styles.tagline}>
-            Кав'ярня в двох кроках від вашого двору — для ранків, які хочеться
+            Кав'ярня за два кроки від вашого двору — для ранків, які хочеться
             повторити, і для розмов, що починаються з першої чашки.
           </p>
           <span className={styles.handNote}>двері завжди відчинені ☕</span>
         </motion.div>
 
         <motion.nav
-          aria-label="Навигация в подвале"
+          aria-label="Навігація у підвалі"
           initial={{ opacity: 0, y: 26 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-40px" }}

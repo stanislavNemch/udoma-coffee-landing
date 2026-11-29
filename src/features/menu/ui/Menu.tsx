@@ -30,7 +30,7 @@ export default function Menu() {
           <span className="eyebrow">наше меню</span>
           <h2 className="title">Світло, чесно й з душею</h2>
           <p className="section-lead">
-            Коротке меню для тихих ранків, швидких вітальних і неспішних розмов.
+            Коротке меню для тихих ранків, швидких привітань і неспішних розмов.
             Все просто, але в кожній чашці — відчуття дому.
           </p>
           <p className={styles.handNote}>
